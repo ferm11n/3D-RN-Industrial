@@ -1,0 +1,177 @@
+{
+  "type": "FeatureCollection",
+  "name": "edhipsa_nodos_rio_negro",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node-alto-valle",
+        "nombre": "Alto Valle / Cipolletti",
+        "subtitulo": "Polo de Servicios Petroleros & Logística",
+        "categoria": "polo_servicios",
+        "ciudad_referencia": "Cipolletti",
+        "altitud_m": 265,
+        "operativo": true,
+        "descripcion": "Cabecera oeste del corredor energético provincial. Concentra empresas de servicios especiales, parques industriales y vinculación directa con Cuenca Neuquina y RN 22.",
+        "capacidad_clave": "Hub de servicios + interconexión SADI 132/500 kV",
+        "assetKind": "industrial_hub"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-67.9903, -38.9339]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node-puesto-flores",
+        "nombre": "Puesto Flores",
+        "subtitulo": "Yacimiento Activo — Batería & Pozos",
+        "categoria": "yacimiento",
+        "ciudad_referencia": "General Roca",
+        "altitud_m": 340,
+        "operativo": true,
+        "descripcion": "Bloque hidrocarburífero de referencia en Río Negro con infraestructura de captación, planta de tratamiento de crudo y despacho hacia el sistema troncal de oleoductos.",
+        "capacidad_clave": "Operación continua — Batería colectora & red de pozos",
+        "assetKind": "oilfield_battery",
+        "telemetry": {
+          "isMock": true,
+          "updatedLabel": "DEMO TELEMETRÍA (Datos simulados)",
+          "wellCountActive": 28,
+          "wellCountTotal": 32,
+          "metrics": [
+            {
+              "id": "oil-flow",
+              "label": "Caudal Crudo",
+              "value": "412.6",
+              "unit": "m³/d",
+              "status": "optimo",
+              "delta": "+2.4%"
+            },
+            {
+              "id": "gas-flow",
+              "label": "Caudal Gas",
+              "value": "118.4",
+              "unit": "Mm³/d",
+              "status": "nominal",
+              "delta": "+0.8%"
+            },
+            {
+              "id": "manifold-pressure",
+              "label": "Presión Colector",
+              "value": "42.8",
+              "unit": "bar",
+              "status": "nominal"
+            },
+            {
+              "id": "bsw",
+              "label": "Corte de Agua (BS&W)",
+              "value": "14.2",
+              "unit": "%",
+              "status": "alerta"
+            }
+          ]
+        }
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-67.545, -38.865]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node-chelforo",
+        "nombre": "Estación Chelforó",
+        "subtitulo": "Nodo Troncal de Bombeo VMOS / Valle Medio",
+        "categoria": "estacion_bombeo",
+        "ciudad_referencia": "Chelforó",
+        "altitud_m": 185,
+        "operativo": true,
+        "descripcion": "Punto estratégico de convergencia logística y energética en el Valle Medio rionegrino. Cabecera de bombeo del oleoducto Vaca Muerta Oil Sur hacia el Atlántico.",
+        "capacidad_clave": "Estación de bombeo troncal + cruce RN 22 y 132 kV",
+        "assetKind": "pumping_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-66.5267, -39.0985]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node-punta-colorada",
+        "nombre": "Punta Colorada (VMOS)",
+        "subtitulo": "Terminal Exportadora de Crudo — Aguas Profundas",
+        "categoria": "terminal_crudo",
+        "ciudad_referencia": "Sierra Grande",
+        "altitud_m": 18,
+        "operativo": true,
+        "descripcion": "Terminal marítima de exportación sobre el Golfo San Matías con parque de tanques de gran capacidad y monoboyas offshore para buques VLCC.",
+        "capacidad_clave": "Parque de almacenaje + despacho offshore VLCC",
+        "assetKind": "tank_terminal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-65.0252, -41.6968]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node-puerto-sae",
+        "nombre": "Puerto SAE",
+        "subtitulo": "Terminal Portuaria San Antonio Este",
+        "categoria": "puerto",
+        "ciudad_referencia": "San Antonio Este",
+        "altitud_m": 8,
+        "operativo": true,
+        "descripcion": "Puerto de aguas profundas naturalmente abrigado en el Golfo San Matías, clave para importación de equipamiento energético, logística de proyectos y exportación regional.",
+        "capacidad_clave": "Muelle multipropósito — Calado natural profundo",
+        "assetKind": "port_pier"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-64.8814, -40.8056]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node-sesa-lng",
+        "nombre": "SESA LNG (Fuerte Argentino)",
+        "subtitulo": "Polo de Licuefacción Offshore — Golfo San Matías",
+        "categoria": "lng_offshore",
+        "ciudad_referencia": "Las Grutas",
+        "altitud_m": 5,
+        "operativo": false,
+        "descripcion": "Emplazamiento costero-marítimo en Fuerte Argentino para unidades flotantes de licuefacción de gas natural (FLNG) alimentadas desde el corredor gasífero rionegrino.",
+        "capacidad_clave": "Buques FLNG offshore + ducto de alimentación dedicada",
+        "assetKind": "lng_offshore"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-65.065, -41.158]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node-viedma",
+        "nombre": "Viedma",
+        "subtitulo": "Capital Provincial — Sede Institucional EDHIPSA",
+        "categoria": "capital",
+        "ciudad_referencia": "Viedma",
+        "altitud_m": 12,
+        "operativo": true,
+        "descripcion": "Centro administrativo de la Provincia de Río Negro y sede institucional de EDHIPSA para la gestión de rondas licitatorias, contratos y vinculación con inversores.",
+        "capacidad_clave": "Mesa de Negocio Provincial + Aeropuerto + RN 3 / RN 250",
+        "assetKind": "institutional_hq"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-62.9967, -40.8135]
+      }
+    }
+  ]
+}

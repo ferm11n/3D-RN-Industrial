@@ -1,0 +1,204 @@
+{
+  "type": "FeatureCollection",
+  "name": "edhipsa_corredores_rio_negro",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corr-vmos",
+        "nombre": "Oleoducto VMOS (Vaca Muerta Oil Sur)",
+        "tipo": "ducto",
+        "subtipo": "Oleoducto Exportación Crudo",
+        "color": "#f97316",
+        "ancho": 5,
+        "descripcion": "Corredor troncal de crudo desde Alto Valle / Puesto Flores y Estación Chelforó hasta la terminal marítima de Punta Colorada.",
+        "longitud_km": 437
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-67.9903, -38.9339],
+          [-67.82, -38.95],
+          [-67.545, -38.865],
+          [-67.08, -39.02],
+          [-66.5267, -39.0985],
+          [-66.22, -39.75],
+          [-65.95, -40.48],
+          [-65.48, -41.25],
+          [-65.34, -41.58],
+          [-65.0252, -41.6968]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corr-gas-san-matias",
+        "nombre": "Gasoducto San Matías — Alimentación SESA LNG",
+        "tipo": "ducto",
+        "subtipo": "Gasoducto de Exportación GNL",
+        "color": "#22d3ee",
+        "ancho": 4.5,
+        "descripcion": "Traza gasífera dedicada hacia el Golfo San Matías para abastecimiento del polo de licuefacción SESA LNG en Fuerte Argentino.",
+        "longitud_km": 310
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-66.5267, -39.0985],
+          [-66.05, -39.21],
+          [-65.65, -39.32],
+          [-65.35, -39.92],
+          [-65.08, -40.68],
+          [-65.09, -40.95],
+          [-65.065, -41.158]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corr-rn22",
+        "nombre": "Ruta Nacional 22",
+        "tipo": "ruta",
+        "subtipo": "Corredor Vial Bioceánico — Alto Valle / Valle Medio",
+        "color": "#e2e8f0",
+        "ancho": 3,
+        "descripcion": "Arteria vial principal que conecta Cipolletti, General Roca, Villa Regina, Chelforó y Choele Choel.",
+        "longitud_km": 245
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-67.9903, -38.9339],
+          [-67.83, -38.98],
+          [-67.58, -39.03],
+          [-67.08, -39.10],
+          [-66.5267, -39.0985],
+          [-66.08, -39.18],
+          [-65.66, -39.29],
+          [-64.98, -39.08],
+          [-64.09, -38.99]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corr-rn250",
+        "nombre": "Ruta Nacional 250",
+        "tipo": "ruta",
+        "subtipo": "Conexión Valle Medio — Viedma",
+        "color": "#cbd5e1",
+        "ancho": 2.6,
+        "descripcion": "Corredor vial del Valle Inferior que vincula Choele Choel, General Conesa y Viedma.",
+        "longitud_km": 275
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-65.66, -39.29],
+          [-65.25, -39.58],
+          [-64.45, -40.10],
+          [-63.72, -40.48],
+          [-62.9967, -40.8135]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corr-rn3",
+        "nombre": "Ruta Nacional 3",
+        "tipo": "ruta",
+        "subtipo": "Corredor Atlántico — Viedma / Golfo San Matías",
+        "color": "#e2e8f0",
+        "ancho": 3,
+        "descripcion": "Eje vial atlántico que integra Viedma, Puerto SAE, San Antonio Oeste, Fuerte Argentino y Punta Colorada.",
+        "longitud_km": 325
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-62.9967, -40.8135],
+          [-63.95, -40.76],
+          [-64.8814, -40.8056],
+          [-64.96, -40.73],
+          [-65.08, -40.82],
+          [-65.09, -41.16],
+          [-65.36, -41.60],
+          [-65.0252, -41.6968]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corr-lat132-valle",
+        "nombre": "Red Eléctrica 132 kV — Alto Valle / Valle Medio",
+        "tipo": "electricidad",
+        "subtipo": "Línea de Alta Tensión 132 kV",
+        "color": "#facc15",
+        "ancho": 2.5,
+        "descripcion": "Tendido provincial de 132 kV vinculando los polos de generación e infraestructura industrial del Alto Valle y Valle Medio.",
+        "longitud_km": 230
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-67.9903, -38.9339],
+          [-67.545, -38.865],
+          [-67.07, -39.07],
+          [-66.5267, -39.0985],
+          [-65.66, -39.29]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corr-lat132-atlantico",
+        "nombre": "Red Eléctrica 132 kV — Eje Atlántico / Golfo San Matías",
+        "tipo": "electricidad",
+        "subtipo": "Línea de Alta Tensión 132 kV",
+        "color": "#facc15",
+        "ancho": 2.5,
+        "descripcion": "Interconexión de alta tensión hacia General Conesa, Puerto SAE, Viedma, Sierra Grande y Punta Colorada.",
+        "longitud_km": 410
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-65.66, -39.29],
+          [-64.45, -40.10],
+          [-64.95, -40.73],
+          [-64.8814, -40.8056],
+          [-65.08, -40.83],
+          [-65.34, -41.58],
+          [-65.0252, -41.6968]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "corr-lat132-viedma",
+        "nombre": "Red Eléctrica 132 kV — Ramal Viedma",
+        "tipo": "electricidad",
+        "subtipo": "Línea de Alta Tensión 132 kV",
+        "color": "#facc15",
+        "ancho": 2.2,
+        "descripcion": "Alimentación de 132 kV entre General Conesa y la capital provincial Viedma.",
+        "longitud_km": 162
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-64.45, -40.10],
+          [-63.70, -40.45],
+          [-62.9967, -40.8135]
+        ]
+      }
+    }
+  ]
+}

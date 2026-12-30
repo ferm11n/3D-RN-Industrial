@@ -1,0 +1,187 @@
+{
+  "type": "FeatureCollection",
+  "name": "edhipsa_areas_en_oferta",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "area-puesto-prado",
+        "codigo": "RN-OF-01",
+        "nombre": "Yacimiento Puesto Prado",
+        "cuenca": "Cuenca Neuquina — Triángulo Productivo Norte",
+        "estado": "Disponible",
+        "superficie_km2": 224.0,
+        "recurso": "Petróleo Convencional & Tight Gas",
+        "ciudad_cercana": "General Roca / Allen",
+        "distancia_ciudad_km": 28.0,
+        "distancia_ruta_km": 9.5,
+        "ruta_referencia": "RN 22 / RP 6",
+        "distancia_energia_km": 6.2,
+        "resumen_ejecutivo": "Vértice superior (norte) del triángulo hidrocarburífero junto a Puesto Flores y Estancia Vieja. Bloque con sísmica 3D histórica, pozos exploratorios de referencia y vinculación directa al colector de evacuación hacia Chelforó.",
+        "destacados": [
+          "Ubicado en el vértice norte del triángulo Puesto Prado – Puesto Flores – Estancia Vieja",
+          "Sísmica 3D disponible en Data Room provincial EDHIPSA",
+          "Proximidad directa a baterías colectoras y tendido eléctrico 132 kV"
+        ],
+        "pliego_ref": "PLIEGO-EDHIPSA-2026-PPR01",
+        "centroide": [-67.52, -38.72],
+        "hitos": [
+          {
+            "id": "ppr-acceso",
+            "name": "Portal de Acceso Puesto Prado",
+            "type": "acceso",
+            "lon": -67.52,
+            "lat": -38.72,
+            "description": "Ingreso principal sobre la barda norte con control operativo y EPP."
+          },
+          {
+            "id": "ppr-pozo-1",
+            "name": "Locación Exploratoria PPR-x1",
+            "type": "pozo",
+            "lon": -67.515,
+            "lat": -38.716,
+            "description": "Explanada con torre de perforación objetivo Quintuco / Tordillo."
+          },
+          {
+            "id": "ppr-campamento",
+            "name": "Base Operativa Norte",
+            "type": "campamento",
+            "lon": -67.524,
+            "lat": -38.723,
+            "description": "Módulos técnicos, estiba de caños y personal con EPP."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-67.61, -38.66],
+            [-67.43, -38.66],
+            [-67.43, -38.78],
+            [-67.61, -38.78],
+            [-67.61, -38.66]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "area-estancia-vieja",
+        "codigo": "RN-OF-02",
+        "nombre": "Yacimiento Estancia Vieja",
+        "cuenca": "Cuenca Neuquina — Triángulo Productivo Este",
+        "estado": "En producción",
+        "superficie_km2": 198.5,
+        "recurso": "Crudo Liviano (Medanito) & Gas Asociado",
+        "ciudad_cercana": "General Roca / Cervantes",
+        "distancia_ciudad_km": 21.0,
+        "distancia_ruta_km": 7.4,
+        "ruta_referencia": "RN 22",
+        "distancia_energia_km": 5.5,
+        "resumen_ejecutivo": "Vértice sudeste del triángulo productivo conformado con Puesto Flores y Puesto Prado. Área en producción con infraestructura consolidada, potencial de recuperación secundaria y empalme directo hacia el corredor VMOS.",
+        "destacados": [
+          "Forma el triángulo productivo histórico junto a Puesto Flores y Puesto Prado",
+          "Infraestructura vial y red de ductos internos ya operativos",
+          "Cercanía inmediata a la Ruta Nacional 22 y servicios del Alto Valle"
+        ],
+        "pliego_ref": "PLIEGO-EDHIPSA-2026-EVJ02",
+        "centroide": [-67.32, -38.86],
+        "hitos": [
+          {
+            "id": "evj-acceso",
+            "name": "Ingreso Estancia Vieja",
+            "type": "acceso",
+            "lon": -67.32,
+            "lat": -38.86,
+            "description": "Acceso consolidado desde el eje RN 22 hacia batería y locaciones."
+          },
+          {
+            "id": "evj-pozo",
+            "name": "Pozo Productor EV-12",
+            "type": "pozo",
+            "lon": -67.316,
+            "lat": -38.856,
+            "description": "Locación activa con unidad de bombeo y línea de conducción."
+          },
+          {
+            "id": "evj-campamento",
+            "name": "Campamento Técnico EV",
+            "type": "campamento",
+            "lon": -67.324,
+            "lat": -38.862,
+            "description": "Oficinas de campo, taller y control de seguridad EPP."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-67.41, -38.80],
+            [-67.23, -38.80],
+            [-67.23, -38.92],
+            [-67.41, -38.92],
+            [-67.41, -38.80]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "area-chelforo-sur",
+        "codigo": "RN-OF-03",
+        "nombre": "Área Chelforó Sur — Corredor Medio",
+        "cuenca": "Valle Medio — Eje Energético VMOS",
+        "estado": "En evaluación",
+        "superficie_km2": 412.0,
+        "recurso": "Gas Natural, Storage & Generación Híbrida",
+        "ciudad_cercana": "Chelforó / Choele Choel",
+        "distancia_ciudad_km": 14.0,
+        "distancia_ruta_km": 4.2,
+        "ruta_referencia": "RN 22",
+        "distancia_energia_km": 4.8,
+        "resumen_ejecutivo": "Polígono estratégico al sur de la Estación de Bombeo Chelforó, sobre la meseta rionegrina, ideal para proyectos integrados de hidrocarburos, infraestructura midstream y respaldo renovable.",
+        "destacados": [
+          "Cercanía directa a la traza del oleoducto VMOS y Gasoducto San Matías",
+          "Superficie extensa sobre la barda sur con baja interferencia urbana",
+          "Conectividad logística hacia el Valle Medio y el Golfo San Matías"
+        ],
+        "pliego_ref": "PLIEGO-EDHIPSA-2026-CHS03",
+        "centroide": [-66.58, -39.24],
+        "hitos": [
+          {
+            "id": "chs-acceso",
+            "name": "Acceso Corredor Valle Medio",
+            "type": "acceso",
+            "lon": -66.58,
+            "lat": -39.24,
+            "description": "Ingreso técnico sur vinculado a la Estación Chelforó."
+          },
+          {
+            "id": "chs-campamento",
+            "name": "Campamento Técnico Valle Medio",
+            "type": "campamento",
+            "lon": -66.576,
+            "lat": -39.236,
+            "description": "Área de logística, seguridad operativa y control ambiental."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-66.71, -39.18],
+            [-66.45, -39.18],
+            [-66.45, -39.32],
+            [-66.71, -39.32],
+            [-66.71, -39.18]
+          ]
+        ]
+      }
+    }
+  ]
+}
